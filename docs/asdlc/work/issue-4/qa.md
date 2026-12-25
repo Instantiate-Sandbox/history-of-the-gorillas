@@ -34,5 +34,3 @@ Q1.4: Plain HTML/CSS/JS (no build step), inline SVGs, deployed on GitHub Pages. 
 Q1.5: Vertical scrolling timeline, one card per album with year and a short caption on how the look changed. Optional before/after toggle between eras. (proposed default accepted)
 Q1.6: I write short, factual captions (year, mood, visual style change) with no lyrics or quoted text. (proposed default accepted)
 Q1.7: Title "History of the Gorillas", dark background, bright accent colours per album era. (proposed default accepted)
-
-READY
