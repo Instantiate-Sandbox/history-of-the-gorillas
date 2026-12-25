@@ -1,5 +1,5 @@
 ---
-status: draft
+status: ready
 issue: 4
 ---
 # REQ-4: Gorillas album history site

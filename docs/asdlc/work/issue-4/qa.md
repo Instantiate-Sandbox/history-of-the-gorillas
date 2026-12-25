@@ -25,3 +25,14 @@ Q1.6 [nice-to-know] Text content for captions?
 
 Q1.7 [nice-to-know] Any title, branding or colour preferences?
   Proposed default: Title "History of the Gorillas", dark background, bright accent colours per album era.
+
+## Answers
+Q1.1: Gorillaz (virtual band, cartoon-themed, fits the request). (proposed default accepted)
+Q1.2: Studio albums only: Gorillaz (2001), Demon Days (2005), Plastic Beach (2010), The Fall (2011), Humanz (2017), The Now Now (2018), Song Machine (2020), Cracker Island (2023). (proposed default accepted)
+Q1.3: Original hand-coded SVG cartoons inspired by each era's mood and palette, not reproductions of the real cover art. (proposed default accepted)
+Q1.4: Plain HTML/CSS/JS (no build step), inline SVGs, deployed on GitHub Pages. (proposed default accepted)
+Q1.5: Vertical scrolling timeline, one card per album with year and a short caption on how the look changed. Optional before/after toggle between eras. (proposed default accepted)
+Q1.6: I write short, factual captions (year, mood, visual style change) with no lyrics or quoted text. (proposed default accepted)
+Q1.7: Title "History of the Gorillas", dark background, bright accent colours per album era. (proposed default accepted)
+
+READY

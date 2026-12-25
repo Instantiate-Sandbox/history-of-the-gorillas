@@ -3,3 +3,5 @@
 
 ## Resume here
 Phase: clarify. Ask: which "Gorillas" band/albums, illustration source, stack/hosting.
+
+- clarify: round 1 answered (all defaults accepted); marked READY.
