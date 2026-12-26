@@ -1,8 +1,8 @@
 # Progress – issue 5
-Type: feature · Phase done: intake
+Type: feature · Phase done: clarify
 
 ## Resume here
-Next phase: clarify. Open questions: base app not yet present in repo (dependency); persistence of the setting; tick box location; green shade.
+Next phase: spec. All Q1.x answered (defaults accepted). Dependency: base app must be merged to main before implementation.
 
 ## Needs human
-- None yet.
+- None.
