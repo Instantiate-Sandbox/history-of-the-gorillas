@@ -64,6 +64,14 @@
       });
     }
 
+    var gs = doc.getElementById('green-skin');
+    var prefs = win.GorillasPrefs;
+    if (gs && prefs) {
+      gs.checked = prefs.get();
+      prefs.apply(doc, gs.checked);
+      gs.addEventListener('change', function () { prefs.set(gs.checked); });
+    }
+
     var reveals = Array.prototype.slice.call(doc.querySelectorAll('.reveal'));
     var reduced = win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var show = function (e) { e.classList.add('in'); };

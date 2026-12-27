@@ -6,7 +6,7 @@ Managed by Instantiate ASDLC. Keep this file ≤ 120 lines: it loads into every 
 "History of the Gorillas": a new app, currently an empty repo (README only; no stack chosen yet). It is the home repo, so app overview lives in .asdlc/app/APP.md.
 
 ## Commands (source of truth: .asdlc/repo.yaml)
-None yet: all commands are null until a stack is added. The first feature that adds code must fill in install/lint/test/build in repo.yaml and CI.
+install: `pnpm install --frozen-lockfile`; test: `pnpm test` (others null).
 
 ## Conventions
 - Stack skill: pick asdlc:stack-react-python or asdlc:stack-expo when the stack is chosen. Conventional Commits. TDD per acceptance criterion.
