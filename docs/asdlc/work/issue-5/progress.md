@@ -19,3 +19,6 @@ Resume here: next phase verify/review.
 Fresh `pnpm install --frozen-lockfile` and `pnpm test`: 41 pass, 0 fail, exit 0. All 8 ACs mapped to tests in verify.md.
 Still needs human: AC7 visual check and no-first-paint-flash check in a real browser.
 Resume here: next phase review (open PR).
+
+## Review phase (done)
+Self-review of diff: no issues. PR opened. Still needs human: AC7 visual and first-paint flash check in a real browser.
