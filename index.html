@@ -23,6 +23,14 @@
       <a href="#album-2020">2020</a>
       <a href="#album-2023">2023</a>
   </nav>
+  <section id="compare" hidden aria-label="Compare two albums">
+    <div class="controls">
+      <button type="button" id="compare-toggle" aria-pressed="false" aria-expanded="false" aria-controls="compare-view">Compare albums</button>
+      <label>Left <select id="compare-a"></select></label>
+      <label>Right <select id="compare-b"></select></label>
+    </div>
+    <div id="compare-view" class="compare-view" hidden></div>
+  </section>
   <main>
     <ol id="timeline">
       <li>

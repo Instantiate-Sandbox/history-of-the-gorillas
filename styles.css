@@ -49,7 +49,7 @@ main { max-width: 60rem; margin: 0 auto; padding: 1rem; }
 .card svg { border-radius: .5rem; width: 100%; }
 .caption { margin: 0; color: var(--muted); }
 
-#compare { padding: .5rem 0 1rem; }
+#compare { max-width: 60rem; margin: 0 auto; padding: .75rem 1rem 0; }
 #compare .controls { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 #compare button, #compare select {
   font: inherit; color: var(--fg); background: var(--panel);
