@@ -12,3 +12,9 @@ Phase: implement. Start at Task 1 of plan.md.
 
 ## Needs human (at release)
 - Enable GitHub Pages (source: GitHub Actions); skim captions for accuracy; visually check 360px/900px layouts (no browser in worker).
+
+- implement: Tasks 1-5 done (32 tests pass via `pnpm test`). Pages workflow + README added. Task 5 tests were written alongside the workflow, not red-first.
+- Note: compare panes use `data-album` attr so per-album `--accent` applies to cloned SVGs.
+
+## Resume here
+Phase: implement complete. Next: verify.
