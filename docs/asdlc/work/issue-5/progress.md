@@ -1,16 +1,12 @@
 # Progress – issue 5
-Type: feature · Phase done: spec
+Type: feature · Phase done: plan
 
 ## Resume here
-Next phase: plan, but only after the base app is merged to main (spec.md is written stack-agnostic). Dependency: base app must be merged to main before implementation.
+Next phase: implement (strategy inline). Follow plan.md tasks 1 to 4. Base app is on main (merged into this branch).
 
-## Needs human
-- Plan phase blocked on the same dependency: merge the base app to main (or tell me to plan against a specific branch or stack), then re-run plan.
-- Base app is not on main (repo has only a README). Per Q1.1 this item is parked until it is merged. A person can say to proceed against a different branch (e.g. origin/asdlc/issue-4) or choose a stack.
+## Plan phase (done)
+- Base app found on main (static HTML/CSS/JS, pnpm test, jsdom). plan.md written against it. Earlier "Needs human" blockers are resolved.
+- Gorillas = 5 SVG face circles; no settings area, so toolbar row is added.
 
-## Plan phase (blocked)
-- Re-checked origin: main still holds only README.md; origin/asdlc/issue-4 has only plan/spec docs, no app code. No stack, Gorilla rendering approach or settings area exists to plan against, and there is no .asdlc/repo.yaml.
-- plan.md not written, because every task needs exact file paths and interfaces that would be guesses.
-
-## Plan phase re-check (round 2)
-- origin/main still has only README.md (commit cda9d55). No app, stack or repo.yaml. plan.md still not written. Same Needs human as above.
+## Needs human (later)
+- AC7 visual check and first-paint flash check need a real browser; not available in the worker.
