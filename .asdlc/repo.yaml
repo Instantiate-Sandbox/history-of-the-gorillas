@@ -1,0 +1,35 @@
+# Contract between this repo and the ASDLC harness. Agents run THESE commands.
+# No code or stack exists yet (README only): commands are null until the first feature adds a stack.
+# Update this file (and CI) in the PR that introduces the stack.
+version: 1
+app: history-of-the-gorillas
+role: [home]
+stack: []
+home_repo: Instantiate-Sandbox/history-of-the-gorillas
+default_branch: main
+commands:
+  install:   null
+  lint:      null
+  typecheck: null
+  test:      null
+  coverage:  null
+  e2e:       null
+  build:     null
+coverage:
+  min: 0
+  ratchet: true
+protected_paths:
+  - ".github/workflows/**"
+  - "infra/**"
+  - "**/migrations/versions/*.py"
+services:
+  []
+timeouts:
+  command_minutes: 20
+network_allow:
+  []
+health:
+  staging: null
+  production: null
+release:
+  type: release-please
