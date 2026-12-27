@@ -29,3 +29,4 @@ Phase: verify complete. Next: review.
 - review: PR opened. Needs human: install pages workflow, visual check at 360/900px.
 
 - release: autonomy is `pr`; not merging. A human must review and merge the PR, install the Pages workflow template, enable Pages, and check layouts at 360/900px.
+- release: correction: PR #7 was already MERGED by a person. Remaining human items: install Pages workflow from pages.yml.template, enable Pages, check 360/900px layouts.
