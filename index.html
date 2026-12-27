@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+  <title>History of the Gorillas</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1>History of the Gorillas</h1>
+    <p class="intro">Eight studio albums, 2001 to 2023: how the look and mood of the virtual band changed. Illustrations are original sketches, not official art.</p>
+  </header>
+  <nav id="year-nav" aria-label="Albums by year">
+      <a href="#album-2001">2001</a>
+      <a href="#album-2005">2005</a>
+      <a href="#album-2010">2010</a>
+      <a href="#album-2011">2011</a>
+      <a href="#album-2017">2017</a>
+      <a href="#album-2018">2018</a>
+      <a href="#album-2020">2020</a>
+      <a href="#album-2023">2023</a>
+  </nav>
+  <section id="compare" hidden aria-label="Compare two albums">
+    <div class="controls">
+      <button type="button" id="compare-toggle" aria-pressed="false" aria-expanded="false" aria-controls="compare-view">Compare albums</button>
+      <label>Left <select id="compare-a"></select></label>
+      <label>Right <select id="compare-b"></select></label>
+    </div>
+    <div id="compare-view" class="compare-view" hidden></div>
+  </section>
+  <main>
+    <ol id="timeline">
+      <li>
+        <article class="card reveal" id="album-2001">
+          <header><span class="year">2001</span><h2 class="title">Gorillaz</h2></header>
+          <figure><svg role="img" aria-labelledby="t-2001" viewBox="0 0 320 200"><title id="t-2001">Illustration for Gorillaz</title><rect width="320" height="200" fill="#3a3640"/><rect y="140" width="320" height="60" fill="#25222b"/><polygon points="0,140 40,60 80,140" fill="#4b4552"/><polygon points="230,140 270,50 310,140" fill="#4b4552"/><rect x="20" y="20" width="60" height="10" fill="var(--accent)"/><circle cx="100" cy="110" r="26" fill="#8a8590"/><circle cx="91" cy="106" r="4" fill="#111"/><circle cx="109" cy="106" r="4" fill="#111"/><path d="M90 120 Q100 128 110 120" stroke="#111" stroke-width="3" fill="none"/><circle cx="160" cy="115" r="26" fill="#9a8f98"/><circle cx="151" cy="111" r="4" fill="#111"/><circle cx="169" cy="111" r="4" fill="#111"/><path d="M150 125 Q160 133 170 125" stroke="#111" stroke-width="3" fill="none"/><circle cx="220" cy="110" r="26" fill="#847f8c"/><circle cx="211" cy="106" r="4" fill="#111"/><circle cx="229" cy="106" r="4" fill="#111"/><path d="M210 120 Q220 128 230 120" stroke="#111" stroke-width="3" fill="none"/><circle cx="280" cy="30" r="14" fill="var(--accent)"/></svg></figure>
+          <p class="caption">The debut introduces four animated bandmates in a gritty, grey-and-pink look with a lo-fi, street-level mood.</p>
+        </article>
+      </li>
+      <li>
+        <article class="card reveal" id="album-2005">
+          <header><span class="year">2005</span><h2 class="title">Demon Days</h2></header>
+          <figure><svg role="img" aria-labelledby="t-2005" viewBox="0 0 320 200"><title id="t-2005">Illustration for Demon Days</title><rect width="320" height="200" fill="#0b2a1e"/><circle cx="260" cy="40" r="22" fill="#d8f0c8"/><polygon points="0,200 0,120 40,80 70,130 110,70 150,130 190,90 230,140 320,100 320,200" fill="#06150f"/><rect x="30" y="150" width="260" height="6" fill="var(--accent)"/><circle cx="60" cy="30" r="2" fill="#fff"/><circle cx="120" cy="50" r="2" fill="#fff"/><circle cx="190" cy="25" r="2" fill="#fff"/><circle cx="160" cy="140" r="26" fill="#2e5a46"/><circle cx="151" cy="136" r="4" fill="#111"/><circle cx="169" cy="136" r="4" fill="#111"/><path d="M150 150 Q160 158 170 150" stroke="#111" stroke-width="3" fill="none"/><path d="M40 190 L60 160 L80 190 Z" fill="var(--accent)"/></svg></figure>
+          <p class="caption">The look turns from grimy pop to a dark green night, with a haunted, cinematic feel after the debut.</p>
+        </article>
+      </li>
+      <li>
+        <article class="card reveal" id="album-2010">
+          <header><span class="year">2010</span><h2 class="title">Plastic Beach</h2></header>
+          <figure><svg role="img" aria-labelledby="t-2010" viewBox="0 0 320 200"><title id="t-2010">Illustration for Plastic Beach</title><rect width="320" height="200" fill="#bfe9f2"/><rect y="120" width="320" height="80" fill="#6fc3d8"/><ellipse cx="160" cy="125" rx="90" ry="22" fill="#f5b8d0"/><rect x="140" y="70" width="40" height="55" fill="var(--accent)"/><polygon points="130,70 160,40 190,70" fill="#fff3b0"/><circle cx="60" cy="40" r="18" fill="#fff3b0"/><path d="M0 150 Q40 135 80 150 T160 150 T240 150 T320 150" stroke="#fff" stroke-width="3" fill="none"/><circle cx="260" cy="170" r="8" fill="#f5b8d0"/><circle cx="230" cy="180" r="5" fill="#fff"/></svg></figure>
+          <p class="caption">Colours move from midnight to pastel seaside, trading gloom for a bright, strange island built from rubbish.</p>
+        </article>
+      </li>
+      <li>
+        <article class="card reveal" id="album-2011">
+          <header><span class="year">2011</span><h2 class="title">The Fall</h2></header>
+          <figure><svg role="img" aria-labelledby="t-2011" viewBox="0 0 320 200"><title id="t-2011">Illustration for The Fall</title><rect width="320" height="200" fill="#6b5a6e"/><rect y="130" width="320" height="70" fill="#3b3340"/><polygon points="130,130 190,130 320,200 0,200" fill="#2a2430"/><rect x="156" y="140" width="8" height="14" fill="var(--accent)"/><rect x="154" y="165" width="12" height="22" fill="var(--accent)"/><circle cx="260" cy="60" r="24" fill="#e0a56a"/><rect x="0" y="100" width="320" height="30" fill="#8c6f7a"/><rect x="40" y="90" width="10" height="40" fill="#2a2430"/><rect x="270" y="85" width="10" height="45" fill="#2a2430"/></svg></figure>
+          <p class="caption">A softer, muted road-trip mood replaces the island fantasy, with dusky tones from a tour spent on the move.</p>
+        </article>
+      </li>
+      <li>
+        <article class="card reveal" id="album-2017">
+          <header><span class="year">2017</span><h2 class="title">Humanz</h2></header>
+          <figure><svg role="img" aria-labelledby="t-2017" viewBox="0 0 320 200"><title id="t-2017">Illustration for Humanz</title><rect width="320" height="200" fill="#12001f"/><polygon points="0,0 120,0 60,110" fill="var(--accent)"/><polygon points="320,0 320,120 200,60" fill="#00e5ff"/><rect x="110" y="90" width="90" height="60" fill="#ffee00" transform="rotate(-12 155 120)"/><circle cx="240" cy="150" r="34" fill="#ff2d95"/><circle cx="60" cy="150" r="22" fill="#7cff00"/><path d="M0 190 L50 120 L100 190 L150 100 L200 190" stroke="#fff" stroke-width="4" fill="none"/><circle cx="160" cy="60" r="26" fill="#ffd1f0"/><circle cx="151" cy="56" r="4" fill="#111"/><circle cx="169" cy="56" r="4" fill="#111"/><path d="M150 70 Q160 78 170 70" stroke="#111" stroke-width="3" fill="none"/></svg></figure>
+          <p class="caption">The palette turns loud and chaotic, a bolder neon collage that swaps calm for party-at-the-end-of-the-world energy.</p>
+        </article>
+      </li>
+      <li>
+        <article class="card reveal" id="album-2018">
+          <header><span class="year">2018</span><h2 class="title">The Now Now</h2></header>
+          <figure><svg role="img" aria-labelledby="t-2018" viewBox="0 0 320 200"><title id="t-2018">Illustration for The Now Now</title><rect width="320" height="200" fill="#ffb27a"/><rect y="0" width="320" height="70" fill="#ff8a8a"/><circle cx="160" cy="110" r="46" fill="var(--accent)"/><rect y="110" width="320" height="90" fill="#4a3a6a"/><rect x="0" y="125" width="320" height="4" fill="#ffd9a8"/><rect x="40" y="140" width="240" height="4" fill="#ffd9a8"/><polygon points="20,110 40,70 60,110" fill="#2e2448"/><polygon points="260,110 285,60 305,110" fill="#2e2448"/></svg></figure>
+          <p class="caption">Colour shifts from neon overload to a calm, warm sunset, with a stripped-back mood after the crowded previous record.</p>
+        </article>
+      </li>
+      <li>
+        <article class="card reveal" id="album-2020">
+          <header><span class="year">2020</span><h2 class="title">Song Machine</h2></header>
+          <figure><svg role="img" aria-labelledby="t-2020" viewBox="0 0 320 200"><title id="t-2020">Illustration for Song Machine</title><rect width="320" height="200" fill="#1a1a2e"/><rect x="8" y="8" width="96" height="88" fill="#ff5e5b"/><rect x="112" y="8" width="96" height="88" fill="var(--accent)"/><rect x="216" y="8" width="96" height="88" fill="#6bd6ff"/><rect x="8" y="104" width="148" height="88" fill="#f5e050"/><rect x="164" y="104" width="148" height="88" fill="#b388ff"/><circle cx="56" cy="52" r="20" fill="#1a1a2e"/><polygon points="130,80 160,20 190,80" fill="#1a1a2e"/><circle cx="82" cy="148" r="26" fill="#1a1a2e"/><path d="M180 170 L240 120 L300 170" stroke="#1a1a2e" stroke-width="6" fill="none"/></svg></figure>
+          <p class="caption">The single look gives way to an episodic format, so the art breaks into brighter, separate panels.</p>
+        </article>
+      </li>
+      <li>
+        <article class="card reveal" id="album-2023">
+          <header><span class="year">2023</span><h2 class="title">Cracker Island</h2></header>
+          <figure><svg role="img" aria-labelledby="t-2023" viewBox="0 0 320 200"><title id="t-2023">Illustration for Cracker Island</title><rect width="320" height="200" fill="#0a0a2a"/><rect y="140" width="320" height="60" fill="#12124a"/><ellipse cx="160" cy="145" rx="100" ry="20" fill="#1c1c70"/><polygon points="130,140 160,50 190,140" fill="var(--accent)"/><circle cx="60" cy="40" r="16" fill="#ff4df0"/><circle cx="270" cy="60" r="10" fill="#4dffea"/><path d="M0 170 Q80 150 160 170 T320 170" stroke="#4dffea" stroke-width="3" fill="none"/><circle cx="160" cy="45" r="8" fill="#fff"/><rect x="40" y="120" width="12" height="25" fill="#ff4df0"/><rect x="270" y="115" width="12" height="30" fill="#4dffea"/></svg></figure>
+          <p class="caption">Visuals move from episodes to one glowing neon island, a cooler, more cohesive world after the patchwork before.</p>
+        </article>
+      </li>
+    </ol>
+  </main>
+</body>
+</html>
