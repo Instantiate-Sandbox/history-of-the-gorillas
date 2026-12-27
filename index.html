@@ -6,6 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
   <title>History of the Gorillas</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="prefs.js"></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -23,6 +24,7 @@
       <a href="#album-2020">2020</a>
       <a href="#album-2023">2023</a>
   </nav>
+  <div class="toolbar"><label><input type="checkbox" id="green-skin"> Green gorillas</label></div>
   <section id="compare" hidden aria-label="Compare two albums">
     <div class="controls">
       <button type="button" id="compare-toggle" aria-pressed="false" aria-expanded="false" aria-controls="compare-view">Compare albums</button>
@@ -36,14 +38,14 @@
       <li>
         <article class="card reveal" id="album-2001">
           <header><span class="year">2001</span><h2 class="title">Gorillaz</h2></header>
-          <figure><svg role="img" aria-labelledby="t-2001" viewBox="0 0 320 200"><title id="t-2001">Illustration for Gorillaz</title><rect width="320" height="200" fill="#3a3640"/><rect y="140" width="320" height="60" fill="#25222b"/><polygon points="0,140 40,60 80,140" fill="#4b4552"/><polygon points="230,140 270,50 310,140" fill="#4b4552"/><rect x="20" y="20" width="60" height="10" fill="var(--accent)"/><circle cx="100" cy="110" r="26" fill="#8a8590"/><circle cx="91" cy="106" r="4" fill="#111"/><circle cx="109" cy="106" r="4" fill="#111"/><path d="M90 120 Q100 128 110 120" stroke="#111" stroke-width="3" fill="none"/><circle cx="160" cy="115" r="26" fill="#9a8f98"/><circle cx="151" cy="111" r="4" fill="#111"/><circle cx="169" cy="111" r="4" fill="#111"/><path d="M150 125 Q160 133 170 125" stroke="#111" stroke-width="3" fill="none"/><circle cx="220" cy="110" r="26" fill="#847f8c"/><circle cx="211" cy="106" r="4" fill="#111"/><circle cx="229" cy="106" r="4" fill="#111"/><path d="M210 120 Q220 128 230 120" stroke="#111" stroke-width="3" fill="none"/><circle cx="280" cy="30" r="14" fill="var(--accent)"/></svg></figure>
+          <figure><svg role="img" aria-labelledby="t-2001" viewBox="0 0 320 200"><title id="t-2001">Illustration for Gorillaz</title><rect width="320" height="200" fill="#3a3640"/><rect y="140" width="320" height="60" fill="#25222b"/><polygon points="0,140 40,60 80,140" fill="#4b4552"/><polygon points="230,140 270,50 310,140" fill="#4b4552"/><rect x="20" y="20" width="60" height="10" fill="var(--accent)"/><circle class="gorilla-skin" cx="100" cy="110" r="26" fill="#8a8590"/><circle cx="91" cy="106" r="4" fill="#111"/><circle cx="109" cy="106" r="4" fill="#111"/><path d="M90 120 Q100 128 110 120" stroke="#111" stroke-width="3" fill="none"/><circle class="gorilla-skin" cx="160" cy="115" r="26" fill="#9a8f98"/><circle cx="151" cy="111" r="4" fill="#111"/><circle cx="169" cy="111" r="4" fill="#111"/><path d="M150 125 Q160 133 170 125" stroke="#111" stroke-width="3" fill="none"/><circle class="gorilla-skin" cx="220" cy="110" r="26" fill="#847f8c"/><circle cx="211" cy="106" r="4" fill="#111"/><circle cx="229" cy="106" r="4" fill="#111"/><path d="M210 120 Q220 128 230 120" stroke="#111" stroke-width="3" fill="none"/><circle cx="280" cy="30" r="14" fill="var(--accent)"/></svg></figure>
           <p class="caption">The debut introduces four animated bandmates in a gritty, grey-and-pink look with a lo-fi, street-level mood.</p>
         </article>
       </li>
       <li>
         <article class="card reveal" id="album-2005">
           <header><span class="year">2005</span><h2 class="title">Demon Days</h2></header>
-          <figure><svg role="img" aria-labelledby="t-2005" viewBox="0 0 320 200"><title id="t-2005">Illustration for Demon Days</title><rect width="320" height="200" fill="#0b2a1e"/><circle cx="260" cy="40" r="22" fill="#d8f0c8"/><polygon points="0,200 0,120 40,80 70,130 110,70 150,130 190,90 230,140 320,100 320,200" fill="#06150f"/><rect x="30" y="150" width="260" height="6" fill="var(--accent)"/><circle cx="60" cy="30" r="2" fill="#fff"/><circle cx="120" cy="50" r="2" fill="#fff"/><circle cx="190" cy="25" r="2" fill="#fff"/><circle cx="160" cy="140" r="26" fill="#2e5a46"/><circle cx="151" cy="136" r="4" fill="#111"/><circle cx="169" cy="136" r="4" fill="#111"/><path d="M150 150 Q160 158 170 150" stroke="#111" stroke-width="3" fill="none"/><path d="M40 190 L60 160 L80 190 Z" fill="var(--accent)"/></svg></figure>
+          <figure><svg role="img" aria-labelledby="t-2005" viewBox="0 0 320 200"><title id="t-2005">Illustration for Demon Days</title><rect width="320" height="200" fill="#0b2a1e"/><circle cx="260" cy="40" r="22" fill="#d8f0c8"/><polygon points="0,200 0,120 40,80 70,130 110,70 150,130 190,90 230,140 320,100 320,200" fill="#06150f"/><rect x="30" y="150" width="260" height="6" fill="var(--accent)"/><circle cx="60" cy="30" r="2" fill="#fff"/><circle cx="120" cy="50" r="2" fill="#fff"/><circle cx="190" cy="25" r="2" fill="#fff"/><circle class="gorilla-skin" cx="160" cy="140" r="26" fill="#2e5a46"/><circle cx="151" cy="136" r="4" fill="#111"/><circle cx="169" cy="136" r="4" fill="#111"/><path d="M150 150 Q160 158 170 150" stroke="#111" stroke-width="3" fill="none"/><path d="M40 190 L60 160 L80 190 Z" fill="var(--accent)"/></svg></figure>
           <p class="caption">The look turns from grimy pop to a dark green night, with a haunted, cinematic feel after the debut.</p>
         </article>
       </li>
@@ -64,7 +66,7 @@
       <li>
         <article class="card reveal" id="album-2017">
           <header><span class="year">2017</span><h2 class="title">Humanz</h2></header>
-          <figure><svg role="img" aria-labelledby="t-2017" viewBox="0 0 320 200"><title id="t-2017">Illustration for Humanz</title><rect width="320" height="200" fill="#12001f"/><polygon points="0,0 120,0 60,110" fill="var(--accent)"/><polygon points="320,0 320,120 200,60" fill="#00e5ff"/><rect x="110" y="90" width="90" height="60" fill="#ffee00" transform="rotate(-12 155 120)"/><circle cx="240" cy="150" r="34" fill="#ff2d95"/><circle cx="60" cy="150" r="22" fill="#7cff00"/><path d="M0 190 L50 120 L100 190 L150 100 L200 190" stroke="#fff" stroke-width="4" fill="none"/><circle cx="160" cy="60" r="26" fill="#ffd1f0"/><circle cx="151" cy="56" r="4" fill="#111"/><circle cx="169" cy="56" r="4" fill="#111"/><path d="M150 70 Q160 78 170 70" stroke="#111" stroke-width="3" fill="none"/></svg></figure>
+          <figure><svg role="img" aria-labelledby="t-2017" viewBox="0 0 320 200"><title id="t-2017">Illustration for Humanz</title><rect width="320" height="200" fill="#12001f"/><polygon points="0,0 120,0 60,110" fill="var(--accent)"/><polygon points="320,0 320,120 200,60" fill="#00e5ff"/><rect x="110" y="90" width="90" height="60" fill="#ffee00" transform="rotate(-12 155 120)"/><circle cx="240" cy="150" r="34" fill="#ff2d95"/><circle cx="60" cy="150" r="22" fill="#7cff00"/><path d="M0 190 L50 120 L100 190 L150 100 L200 190" stroke="#fff" stroke-width="4" fill="none"/><circle class="gorilla-skin" cx="160" cy="60" r="26" fill="#ffd1f0"/><circle cx="151" cy="56" r="4" fill="#111"/><circle cx="169" cy="56" r="4" fill="#111"/><path d="M150 70 Q160 78 170 70" stroke="#111" stroke-width="3" fill="none"/></svg></figure>
           <p class="caption">The palette turns loud and chaotic, a bolder neon collage that swaps calm for party-at-the-end-of-the-world energy.</p>
         </article>
       </li>

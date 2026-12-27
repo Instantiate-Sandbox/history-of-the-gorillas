@@ -8,10 +8,10 @@ stack: []
 home_repo: Instantiate-Sandbox/history-of-the-gorillas
 default_branch: main
 commands:
-  install:   null
+  install:   pnpm install --frozen-lockfile
   lint:      null
   typecheck: null
-  test:      null
+  test:      pnpm test
   coverage:  null
   e2e:       null
   build:     null

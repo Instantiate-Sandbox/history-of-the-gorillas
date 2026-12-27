@@ -83,3 +83,9 @@ html.js .reveal:not(.in) { opacity: 0; transform: translateY(16px); }
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal, html.js .reveal:not(.in) { opacity: 1; transform: none; }
 }
+
+:root { --green-skin: #4CAF50; }
+html.green-gorillas .gorilla-skin { fill: var(--green-skin); }
+.toolbar { display: flex; padding: .5rem 1rem; }
+.toolbar label { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.25rem; cursor: pointer; color: var(--fg); }
+.toolbar input { width: 1.25rem; height: 1.25rem; }
