@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const { read } = require('./helpers');
-const wf = () => read('.github/workflows/pages.yml');
+const wf = () => read('docs/asdlc/work/issue-4/pages.yml.template');
 
 test('workflow exists and triggers on main push', () => {
   assert.match(wf(), /push:\s*\n\s*branches:\s*\[main\]/);

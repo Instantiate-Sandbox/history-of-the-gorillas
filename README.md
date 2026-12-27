@@ -21,4 +21,4 @@ All illustrations are original, generic cartoon sketches drawn for this page. Th
 
 ## Deploy
 
-`.github/workflows/pages.yml` publishes `index.html`, `styles.css` and `app.js` to GitHub Pages on every push to `main`. In the repo settings, set Pages source to "GitHub Actions" once.
+The workflow template at `docs/asdlc/work/issue-4/pages.yml.template` (copy it to `.github/workflows/pages.yml`) publishes `index.html`, `styles.css` and `app.js` to GitHub Pages on every push to `main`. In the repo settings, set Pages source to "GitHub Actions" once.

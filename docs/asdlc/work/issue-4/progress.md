@@ -18,3 +18,6 @@ Phase: implement. Start at Task 1 of plan.md.
 
 ## Resume here
 Phase: implement complete. Next: verify.
+
+## Needs human
+- The push was rejected: the GitHub App lacks `workflows` permission, so `.github/workflows/pages.yml` could not be pushed. It is saved as `docs/asdlc/work/issue-4/pages.yml.template`. A person should copy it to `.github/workflows/pages.yml` (or grant the permission).
