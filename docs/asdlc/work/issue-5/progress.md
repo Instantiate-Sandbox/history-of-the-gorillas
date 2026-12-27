@@ -22,3 +22,7 @@ Resume here: next phase review (open PR).
 
 ## Review phase (done)
 Self-review of diff: no issues. PR opened. Still needs human: AC7 visual and first-paint flash check in a real browser.
+
+## Release phase (done)
+Autonomy `pr`: PR #8 (https://github.com/Instantiate-Sandbox/history-of-the-gorillas/pull/8) was merged by a human; no agent merge or release needed. No tag or release-please run by me. 41 tests pass (verify phase).
+Still needs human: AC7 visual and first-paint flash check in a real browser.
