@@ -1,5 +1,5 @@
 # Verify – issue 5
-`pnpm test`: 41 pass, 0 fail.
+`pnpm test`: 41 pass, 0 fail (re-run fresh in verify phase, exit 0). Other commands in repo.yaml are null.
 
 | AC | Test (tests/greenskin.test.js) |
 |---|---|

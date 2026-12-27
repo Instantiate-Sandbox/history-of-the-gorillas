@@ -14,3 +14,8 @@ Next phase: implement (strategy inline). Follow plan.md tasks 1 to 4. Base app i
 ## Implement phase (done)
 Tasks 1-4 done; 41 tests pass; verify.md written. repo.yaml install/test set. CLAUDE.md commands line left as is (≤120 lines).
 Resume here: next phase verify/review.
+
+## Verify phase (done)
+Fresh `pnpm install --frozen-lockfile` and `pnpm test`: 41 pass, 0 fail, exit 0. All 8 ACs mapped to tests in verify.md.
+Still needs human: AC7 visual check and no-first-paint-flash check in a real browser.
+Resume here: next phase review (open PR).
