@@ -27,3 +27,5 @@ Phase: implement complete. Next: verify.
 ## Resume here
 Phase: verify complete. Next: review.
 - review: PR opened. Needs human: install pages workflow, visual check at 360/900px.
+
+- release: autonomy is `pr`; not merging. A human must review and merge the PR, install the Pages workflow template, enable Pages, and check layouts at 360/900px.
