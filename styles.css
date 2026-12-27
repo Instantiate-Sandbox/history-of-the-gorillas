@@ -1,2 +1,85 @@
-:root{--bg:#0b0b12;--fg:#eeeeee}
-body{background:var(--bg);color:var(--fg)}
+:root {
+  --bg: #0b0b12;
+  --fg: #eeeeee;
+  --muted: #b5b5c4;
+  --accent: #ff8fb8;
+  --panel: #171724;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  overflow-wrap: anywhere;
+}
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid #ffffff; outline-offset: 2px; }
+svg { max-width: 100%; height: auto; display: block; }
+
+.site-header { padding: 2rem 1rem 1rem; max-width: 60rem; margin: 0 auto; }
+h1 { margin: 0 0 .5rem; font-size: clamp(1.75rem, 7vw, 3rem); letter-spacing: -.02em; }
+.intro { margin: 0; color: var(--muted); max-width: 40rem; }
+
+#year-nav {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; gap: .5rem; overflow-x: auto;
+  padding: .6rem 1rem; background: rgba(11, 11, 18, .95);
+  border-bottom: 1px solid #2a2a3c;
+}
+#year-nav a {
+  flex: 0 0 auto; padding: .35rem .75rem; border-radius: 999px;
+  background: var(--panel); color: var(--fg); text-decoration: none; min-height: 2.25rem;
+}
+#year-nav a:hover { background: #26263a; }
+
+main { max-width: 60rem; margin: 0 auto; padding: 1rem; }
+#timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
+.card {
+  min-width: 0; max-width: 100%;
+  background: var(--panel); border-radius: 1rem; padding: 1rem;
+  border-top: 4px solid var(--accent);
+}
+.card header { display: flex; align-items: baseline; gap: .75rem; flex-wrap: wrap; }
+.year { color: var(--accent); font-weight: 700; font-size: 1.5rem; }
+.title { margin: 0; font-size: 1.35rem; }
+.card figure { margin: .75rem 0; }
+.card svg { border-radius: .5rem; width: 100%; }
+.caption { margin: 0; color: var(--muted); }
+
+#compare { padding: .5rem 0 1rem; }
+#compare .controls { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+#compare button, #compare select {
+  font: inherit; color: var(--fg); background: var(--panel);
+  border: 1px solid #44445e; border-radius: .5rem; padding: .5rem .8rem; min-height: 2.5rem;
+}
+#compare button[aria-pressed="true"] { background: #2d2d4a; border-color: var(--accent); }
+.compare-view { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); margin-top: 1rem; }
+.compare-pane { min-width: 0; background: var(--panel); border-radius: 1rem; padding: 1rem; border-top: 4px solid var(--accent); }
+.compare-pane svg { width: 100%; border-radius: .5rem; }
+body.is-compare #timeline { display: none; }
+
+#album-2001, [data-album="album-2001"] { --accent: #ff8fb8; }
+#album-2005, [data-album="album-2005"] { --accent: #5fe3a1; }
+#album-2010, [data-album="album-2010"] { --accent: #7fd6ff; }
+#album-2011, [data-album="album-2011"] { --accent: #f0b35a; }
+#album-2017, [data-album="album-2017"] { --accent: #ff4df0; }
+#album-2018, [data-album="album-2018"] { --accent: #ff7a59; }
+#album-2020, [data-album="album-2020"] { --accent: #c4a1ff; }
+#album-2023, [data-album="album-2023"] { --accent: #4dffea; }
+
+html.js .reveal:not(.in) { opacity: 0; transform: translateY(16px); }
+.reveal { transition: opacity .5s ease, transform .5s ease; }
+
+@media (min-width: 900px) {
+  #timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #timeline > li:nth-child(even) { margin-top: 3rem; }
+  .compare-view { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .reveal, html.js .reveal:not(.in) { opacity: 1; transform: none; }
+}
