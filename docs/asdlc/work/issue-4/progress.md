@@ -26,3 +26,4 @@ Phase: implement complete. Next: verify.
 
 ## Resume here
 Phase: verify complete. Next: review.
+- review: PR opened. Needs human: install pages workflow, visual check at 360/900px.
