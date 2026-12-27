@@ -1,0 +1,2 @@
+:root{--bg:#0b0b12;--fg:#eeeeee}
+body{background:var(--bg);color:var(--fg)}

@@ -1,0 +1,11 @@
+{
+  "name": "history-of-the-gorillas",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
