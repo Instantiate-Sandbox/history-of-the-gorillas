@@ -28,5 +28,3 @@ Q1.4: New localStorage key `gorillas.blackAndWhite` in prefs.js, applied on load
 Q1.5: No. It is off until the user turns it on. (proposed default accepted)
 Q1.6: Greyscale; check text and controls still meet WCAG 2.2 AA contrast (4.5:1 text, 3:1 UI) and fix any that fail. (proposed default accepted)
 Q1.7: Unit tests with the existing test setup (jsdom) for toggle, persistence, class application and the CSS rule, mirroring the green skin tests. (proposed default accepted)
-
-READY
