@@ -19,3 +19,6 @@ Implement done: all 11 ACs covered in tests/bwmode.test.js; `pnpm test` 53 pass.
 
 ## Notes for team
 - Deploy gap: `pages.yml.template` omits `prefs.js` (pre-existing; left unchanged per plan).
+
+## Resume here
+Verify done (verify.md, PASS, 53/53 tests). Next phase: review.
