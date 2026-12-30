@@ -22,3 +22,6 @@ Implement done: all 11 ACs covered in tests/bwmode.test.js; `pnpm test` 53 pass.
 
 ## Resume here
 Verify done (verify.md, PASS, 53/53 tests). Next phase: review.
+
+## Resume here
+Review done: self-reviewed diff, PR opened against main. Next phase: release.
