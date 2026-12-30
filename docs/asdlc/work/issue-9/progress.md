@@ -35,3 +35,6 @@ Review done: self-reviewed diff, PR opened against main. Next phase: release.
 
 ## Resume here
 Release done. Next phase: learn.
+
+## Done (learn)
+- Memory written to .asdlc/app/memory/deploy-and-testing.md; REQ-9 marked built.
