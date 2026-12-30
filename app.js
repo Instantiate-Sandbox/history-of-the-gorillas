@@ -71,6 +71,12 @@
       prefs.apply(doc, gs.checked);
       gs.addEventListener('change', function () { prefs.set(gs.checked); });
     }
+    var bwBox = doc.getElementById('bw-mode');
+    if (bwBox && prefs && prefs.bw) {
+      bwBox.checked = prefs.bw.get();
+      prefs.bw.apply(doc, bwBox.checked);
+      bwBox.addEventListener('change', function () { prefs.bw.set(bwBox.checked); });
+    }
 
     var reveals = Array.prototype.slice.call(doc.querySelectorAll('.reveal'));
     var reduced = win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches;

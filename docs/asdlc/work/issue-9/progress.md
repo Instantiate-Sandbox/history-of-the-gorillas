@@ -9,3 +9,13 @@ Clarify done (all round 1 defaults accepted, qa.md marked READY). Next phase: sp
 
 ## Resume here
 Plan written (plan.md, 4 tasks). Next phase: implement.
+
+## Resume here
+Implement done: all 11 ACs covered in tests/bwmode.test.js; `pnpm test` 53 pass. Next phase: verify.
+
+## Done (implement)
+- B&W pref (prefs.js factory, #bw-mode checkbox, app.js wiring, `html.bw-mode` grayscale filter).
+- Greyscale contrast fixes (apply in both modes): accent #ff4df0 -> #ff66f3, control border #44445e -> #6e6e8c.
+
+## Notes for team
+- Deploy gap: `pages.yml.template` omits `prefs.js` (pre-existing; left unchanged per plan).

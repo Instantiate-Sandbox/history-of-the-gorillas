@@ -1,17 +1,22 @@
 (function () {
   'use strict';
-  var KEY = 'gorillas.greenSkin';
   function store() { try { return window.localStorage; } catch (e) { return null; } }
-  function get() {
-    try { var s = store(); return !!s && s.getItem(KEY) === 'true'; } catch (e) { return false; }
+  function makePref(key, cls) {
+    function get() {
+      try { var s = store(); return !!s && s.getItem(key) === 'true'; } catch (e) { return false; }
+    }
+    function apply(doc, on) {
+      doc.documentElement.classList.toggle(cls, on === undefined ? get() : !!on);
+    }
+    function set(on) {
+      apply(document, !!on);
+      try { var s = store(); if (s) s.setItem(key, on ? 'true' : 'false'); } catch (e) { /* ignore */ }
+    }
+    return { KEY: key, get: get, set: set, apply: apply };
   }
-  function apply(doc, on) {
-    doc.documentElement.classList.toggle('green-gorillas', on === undefined ? get() : !!on);
-  }
-  function set(on) {
-    apply(document, !!on);
-    try { var s = store(); if (s) s.setItem(KEY, on ? 'true' : 'false'); } catch (e) { /* ignore */ }
-  }
-  window.GorillasPrefs = { KEY: KEY, get: get, set: set, apply: apply };
-  apply(document);
+  var green = makePref('gorillas.greenSkin', 'green-gorillas');
+  var bw = makePref('gorillas.blackAndWhite', 'bw-mode');
+  window.GorillasPrefs = { KEY: green.KEY, get: green.get, set: green.set, apply: green.apply, bw: bw };
+  green.apply(document);
+  bw.apply(document);
 })();
