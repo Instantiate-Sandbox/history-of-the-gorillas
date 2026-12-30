@@ -53,7 +53,7 @@ main { max-width: 60rem; margin: 0 auto; padding: 1rem; }
 #compare .controls { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
 #compare button, #compare select {
   font: inherit; color: var(--fg); background: var(--panel);
-  border: 1px solid #44445e; border-radius: .5rem; padding: .5rem .8rem; min-height: 2.5rem;
+  border: 1px solid #6e6e8c; border-radius: .5rem; padding: .5rem .8rem; min-height: 2.5rem;
 }
 #compare button[aria-pressed="true"] { background: #2d2d4a; border-color: var(--accent); }
 .compare-view { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); margin-top: 1rem; }
@@ -65,7 +65,7 @@ body.is-compare #timeline { display: none; }
 #album-2005, [data-album="album-2005"] { --accent: #5fe3a1; }
 #album-2010, [data-album="album-2010"] { --accent: #7fd6ff; }
 #album-2011, [data-album="album-2011"] { --accent: #f0b35a; }
-#album-2017, [data-album="album-2017"] { --accent: #ff4df0; }
+#album-2017, [data-album="album-2017"] { --accent: #ff66f3; }
 #album-2018, [data-album="album-2018"] { --accent: #ff7a59; }
 #album-2020, [data-album="album-2020"] { --accent: #c4a1ff; }
 #album-2023, [data-album="album-2023"] { --accent: #4dffea; }
@@ -86,6 +86,7 @@ html.js .reveal:not(.in) { opacity: 0; transform: translateY(16px); }
 
 :root { --green-skin: #4CAF50; }
 html.green-gorillas .gorilla-skin { fill: var(--green-skin); }
-.toolbar { display: flex; padding: .5rem 1rem; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 1rem; padding: .5rem 1rem; }
 .toolbar label { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.25rem; cursor: pointer; color: var(--fg); }
 .toolbar input { width: 1.25rem; height: 1.25rem; }
+html.bw-mode { filter: grayscale(1); }
