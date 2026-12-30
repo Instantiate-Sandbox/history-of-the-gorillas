@@ -25,3 +25,13 @@ Verify done (verify.md, PASS, 53/53 tests). Next phase: review.
 
 ## Resume here
 Review done: self-reviewed diff, PR opened against main. Next phase: release.
+
+## Done (release)
+- PR #10 merged 2026-12-30T13:09:54Z: https://github.com/Instantiate-Sandbox/history-of-the-gorillas/pull/10
+- No release PR open; no tag created (repo has no release workflows or release-please; none pushed by hand).
+- No CI runs on main (no .github/workflows), so no check or `asdlc-coverage` artifact; coverage.min is 0.
+- Last verified tests: 53/53 pass (verify.md).
+- Note: pages.yml.template omits prefs.js (pre-existing).
+
+## Resume here
+Release done. Next phase: learn.
