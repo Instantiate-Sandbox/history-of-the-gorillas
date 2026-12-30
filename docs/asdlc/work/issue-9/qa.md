@@ -19,3 +19,14 @@ Q1.6 [nice-to-know] Is plain greyscale enough, or should it be high-contrast pur
   Proposed default: Greyscale; check text and controls still meet WCAG 2.2 AA contrast (4.5:1 text, 3:1 UI) and fix any that fail.
 Q1.7 [nice-to-know] Which tests are expected?
   Proposed default: Unit tests with the existing test setup (jsdom) for toggle, persistence, class application and the CSS rule, mirroring the green skin tests.
+
+## Answers
+Q1.1: Whole page, via a CSS `filter: grayscale(1)` on `html.bw-mode`, so nothing is missed. (proposed default accepted)
+Q1.2: B&W wins visually (green renders grey), but both prefs keep their own saved state and the green checkbox stays usable. (proposed default accepted)
+Q1.3: A second checkbox "Black and white" in the existing toolbar, next to "Green gorillas". (proposed default accepted)
+Q1.4: New localStorage key `gorillas.blackAndWhite` in prefs.js, applied on load like the green skin pref. (proposed default accepted)
+Q1.5: No. It is off until the user turns it on. (proposed default accepted)
+Q1.6: Greyscale; check text and controls still meet WCAG 2.2 AA contrast (4.5:1 text, 3:1 UI) and fix any that fail. (proposed default accepted)
+Q1.7: Unit tests with the existing test setup (jsdom) for toggle, persistence, class application and the CSS rule, mirroring the green skin tests. (proposed default accepted)
+
+READY
