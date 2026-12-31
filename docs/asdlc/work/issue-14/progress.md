@@ -10,3 +10,4 @@ Code touchpoints: index.html (nav, cards, intro), app.js (compare options), test
 - spec: spec.md written (11 acceptance criteria). Next phase: plan.
 - plan: plan.md written (3 tasks). Next phase: implement.
 - implement: tasks 1-3 done (tests expect 9, 2026 card/nav/intro, accent #a8e0ff, README). `pnpm test`: 56 pass, 0 fail. Next phase: verify.
+- verify: pnpm test 56/0; criteria checked; verify.md written. Next phase: review.
