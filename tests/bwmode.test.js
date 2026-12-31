@@ -126,7 +126,7 @@ test('greyscale contrast (AC9)', () => {
   assert.ok(c(fg, bg) >= 4.5 && c(fg, panel) >= 4.5);
   assert.ok(c(muted, bg) >= 4.5 && c(muted, panel) >= 4.5);
   const accents = [...css.matchAll(/--accent:\s*(#[0-9a-fA-F]{6})/g)].map((m) => m[1]);
-  assert.ok(accents.length >= 8);
+  assert.ok(accents.length >= 9);
   for (const a of accents) assert.ok(c(a, bg) >= 4.5 && c(a, panel) >= 4.5, a);
   assert.ok(c('#6e6e8c', panel) >= 3 && c('#6e6e8c', bg) >= 3, 'border');
 });

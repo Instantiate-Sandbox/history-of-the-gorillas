@@ -17,10 +17,10 @@ const throwing = () => ({ getItem() { throw new Error('x'); }, setItem() { throw
 const root = (w) => w.document.documentElement;
 const box = (w) => w.document.getElementById('green-skin');
 
-test('markup: 5 skin circles each followed by eyes; css rule present (AC7)', () => {
+test('markup: 8 skin circles each followed by eyes; css rule present (AC7)', () => {
   const d = loadDom().window.document;
   const skins = [...d.querySelectorAll('.gorilla-skin')];
-  assert.equal(skins.length, 5);
+  assert.equal(skins.length, 8);
   for (const s of skins) {
     assert.equal(s.tagName.toLowerCase(), 'circle');
     assert.equal(s.nextElementSibling.getAttribute('fill'), '#111');

@@ -12,7 +12,7 @@ test('title and dark background', () => {
   assert.match(read('styles.css'), /body\s*{[^}]*background:\s*var\(--bg\)/);
 });
 
-test('eight cards in chronological order with titles', () => {
+test('nine cards in chronological order with titles', () => {
   const cards = [...doc().querySelectorAll('#timeline .card')];
   assert.deepEqual(cards.map((c) => [c.id, c.querySelector('.year').textContent.trim(), c.querySelector('.title').textContent.trim()]),
     ALBUMS.map((a) => [a.id, a.year, a.title]));
@@ -36,7 +36,7 @@ test('caption length', () => {
   }
 });
 
-test('captions 2..8 mention change', () => {
+test('captions 2..9 mention change', () => {
   const re = /\b(shift|turn|move|swap|trade|strip|darker|brighter|softer|louder|from|after|replace|bolder|cooler|warmer)/i;
   captions().slice(1).forEach((t) => assert.match(t, re, t));
 });
@@ -48,11 +48,24 @@ test('no quotes in captions', () => {
 test('nav anchors resolve', () => {
   const d = doc();
   const links = [...d.querySelectorAll('#year-nav a')];
-  assert.equal(links.length, 8);
+  assert.equal(links.length, 9);
   for (const a of links) assert.ok(d.getElementById(a.getAttribute('href').slice(1)), a.outerHTML);
 });
 
 test('csp meta present', () => {
   const m = doc().querySelector('meta[http-equiv="Content-Security-Policy"]');
   assert.equal(m.content, "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:");
+});
+
+test('intro starts with Nine studio albums, 2001 to 2026', () => {
+  assert.ok(doc().querySelector('.intro').textContent.startsWith('Nine studio albums, 2001 to 2026'));
+});
+
+test('2026 caption has no 4-digit year, track, guest, feat or label', () => {
+  assert.doesNotMatch(captions()[8], /\b\d{4}\b|track|guest|feat|label/i);
+});
+
+test('every year-nav href resolves to an element id', () => {
+  const d = doc();
+  for (const a of d.querySelectorAll('#year-nav a')) assert.ok(d.getElementById(a.getAttribute('href').slice(1)), a.outerHTML);
 });

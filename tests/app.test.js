@@ -12,11 +12,11 @@ function setup({ reduced = false, io = false } = {}) {
 }
 const $ = (w, s) => w.document.querySelector(s);
 
-test('without init, all 8 cards are visible and compare is hidden', () => {
+test('without init, all 9 cards are visible and compare is hidden', () => {
   const d = loadDom().window.document;
   assert.ok(!d.documentElement.classList.contains('js'));
   assert.ok($({ document: d }, '#compare').hasAttribute('hidden'));
-  assert.equal(d.querySelectorAll('#timeline .card').length, 8);
+  assert.equal(d.querySelectorAll('#timeline .card').length, 9);
   assert.ok(![...d.querySelectorAll('.card')].some((c) => c.hasAttribute('hidden')));
 });
 
@@ -25,7 +25,7 @@ test('init unhides compare and sets defaults', () => {
   assert.ok(w.document.documentElement.classList.contains('js'));
   assert.ok(!$(w, '#compare').hasAttribute('hidden'));
   assert.equal($(w, '#compare-a').value, 'album-2001');
-  assert.equal($(w, '#compare-b').value, 'album-2023');
+  assert.equal($(w, '#compare-b').value, 'album-2026');
   assert.equal($(w, '#compare-toggle').getAttribute('aria-pressed'), 'false');
 });
 
@@ -34,7 +34,7 @@ test('toggle on shows two panes with years and svgs', () => {
   $(w, '#compare-toggle').click();
   const v = $(w, '#compare-view');
   assert.equal(v.querySelectorAll('svg').length, 2);
-  assert.match(v.textContent, /2001/); assert.match(v.textContent, /2023/);
+  assert.match(v.textContent, /2001/); assert.match(v.textContent, /2026/);
   assert.equal($(w, '#compare-toggle').getAttribute('aria-pressed'), 'true');
   assert.equal($(w, '#compare-toggle').getAttribute('aria-expanded'), 'true');
   assert.ok(w.document.body.classList.contains('is-compare'));
@@ -50,7 +50,7 @@ test('toggle off restores the timeline, repeatedly without leaking', () => {
   assert.equal($(w, '#compare-view').children.length, 0);
   assert.ok($(w, '#compare-view').hasAttribute('hidden'));
   assert.ok(!w.document.body.classList.contains('is-compare'));
-  assert.equal(w.document.querySelectorAll('#timeline .card').length, 8);
+  assert.equal(w.document.querySelectorAll('#timeline .card').length, 9);
 });
 
 test('same album in both selects does not throw', () => {
@@ -78,7 +78,7 @@ test('init twice does not double bind', () => {
   const w = setup(); w.GorillasApp.init(w.document); w.GorillasApp.init(w.document);
   $(w, '#compare-toggle').click();
   assert.equal($(w, '#compare-toggle').getAttribute('aria-pressed'), 'true');
-  assert.equal($(w, '#compare-a').options.length, 8);
+  assert.equal($(w, '#compare-a').options.length, 9);
 });
 
 test('reduced motion: reveal elements get .in immediately', () => {

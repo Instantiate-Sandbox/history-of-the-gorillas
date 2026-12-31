@@ -19,9 +19,9 @@ test('no raster files', () => {
 
 test('svgs are non-trivial and distinct', () => {
   const svgs = [...loadDom().window.document.querySelectorAll('#timeline svg')];
-  assert.equal(svgs.length, 8);
+  assert.equal(svgs.length, 9);
   for (const s of svgs) assert.ok(s.querySelectorAll('circle,rect,path,polygon,ellipse,line').length >= 6, s.id);
-  assert.equal(new Set(svgs.map((s) => s.innerHTML)).size, 8);
+  assert.equal(new Set(svgs.map((s) => s.innerHTML)).size, 9);
 });
 
 test('no <image> tags', () => {
