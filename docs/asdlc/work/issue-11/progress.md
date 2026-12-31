@@ -11,3 +11,6 @@ Phase: clarify. Ask: gh-pages branch vs Actions Pages deploy; custom domain; con
 
 ## Spec (2026-12-31)
 - spec.md written (9 ACs). Found issue-4 template omits prefs.js; spec replaces it with a real workflow. Next phase: plan.
+
+## Plan (2026-12-31)
+- plan.md written: 2 tasks (tests+workflow+template removal; README). Next phase: implement.
