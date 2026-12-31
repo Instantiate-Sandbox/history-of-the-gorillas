@@ -10,3 +10,7 @@ Phase: clarify. Ask how The Fall should be presented (nested under Plastic Beach
 Clarify round 1 written to qa.md; awaiting answers.
 - clarify: round 1 answered (all defaults); marked READY
 - plan: plan.md written (3 tasks)
+- implement: tasks 1-3 done (tests, markup, styles); `pnpm test` all green
+
+## Needs human
+- Glance at the rendered page (no browser here): desktop stagger with 7 top-level items, and 320px layout of the nested Fall entry.
