@@ -90,3 +90,7 @@ html.green-gorillas .gorilla-skin { fill: var(--green-skin); }
 .toolbar label { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.25rem; cursor: pointer; color: var(--fg); }
 .toolbar input { width: 1.25rem; height: 1.25rem; }
 html.bw-mode { filter: grayscale(1); }
+
+.sub-timeline { list-style: none; margin: 1rem 0 0; margin-left: 1.5rem; padding: 0 0 0 1rem; border-left: 3px solid #f0b35a; min-width: 0; }
+.badge { background: #f0b35a; color: #1a1205; padding: .15rem .6rem; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+.relation { margin: .5rem 0 0; color: var(--muted); font-style: italic; }
