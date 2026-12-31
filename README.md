@@ -1,6 +1,6 @@
 # History of the Gorillas
 
-A static, dark-themed single page charting how the look and mood of the Gorillaz studio albums changed from 2001 to 2023. Eight cards, one per album, each with an original inline SVG illustration and a short caption on what changed since the previous record. A "Compare albums" toggle shows any two side by side.
+A static, dark-themed single page charting how the look and mood of the Gorillaz studio albums changed from 2001 to 2026. Nine cards, one per album, each with an original inline SVG illustration and a short caption on what changed since the previous record. A "Compare albums" toggle shows any two side by side.
 
 ## View locally
 

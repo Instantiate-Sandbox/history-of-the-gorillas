@@ -69,6 +69,7 @@ body.is-compare #timeline { display: none; }
 #album-2018, [data-album="album-2018"] { --accent: #ff7a59; }
 #album-2020, [data-album="album-2020"] { --accent: #c4a1ff; }
 #album-2023, [data-album="album-2023"] { --accent: #4dffea; }
+#album-2026, [data-album="album-2026"] { --accent: #a8e0ff; }
 
 html.js .reveal:not(.in) { opacity: 0; transform: translateY(16px); }
 .reveal { transition: opacity .5s ease, transform .5s ease; }
