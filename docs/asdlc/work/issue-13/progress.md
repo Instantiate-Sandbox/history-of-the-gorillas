@@ -1,0 +1,8 @@
+# Issue 13 progress
+Type: feature · Repo: home (static site) · Extends REQ-4
+
+## Done
+- intake: issue rewritten, labels updated (asdlc:clarify)
+
+## Resume here
+Phase: clarify. Ask how The Fall should be presented (nested under Plastic Beach / badge / tour track) and whether to keep the 2011 label. Relevant code: index.html (entries for 2010/2011), tests/app.test.js.
