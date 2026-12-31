@@ -4,7 +4,7 @@ const { JSDOM } = require('jsdom');
 const ROOT = path.join(__dirname, '..');
 const ALBUMS = [
   ['2001', 'Gorillaz'], ['2005', 'Demon Days'], ['2010', 'Plastic Beach'], ['2011', 'The Fall'],
-  ['2017', 'Humanz'], ['2018', 'The Now Now'], ['2020', 'Song Machine'], ['2023', 'Cracker Island'],
+  ['2017', 'Humanz'], ['2018', 'The Now Now'], ['2020', 'Song Machine'], ['2023', 'Cracker Island'], ['2026', 'The Mountain'],
 ].map(([year, title]) => ({ id: `album-${year}`, year, title }));
 const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
 function loadDom(opts = {}) { return new JSDOM(read('index.html'), opts); }

@@ -12,7 +12,7 @@ const accents = () => ALBUMS.map((a) => {
 });
 
 test('each album sets a distinct --accent', () => {
-  assert.equal(new Set(accents()).size, 8);
+  assert.equal(new Set(accents()).size, 9);
 });
 
 test('accent contrast', () => {
