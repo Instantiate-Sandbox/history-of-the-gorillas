@@ -16,3 +16,11 @@ Q1.3 [nice-to-know] Should the card show a release date or other facts (month, l
 
 Q1.4 [nice-to-know] Is "Song Machine" (2020) correctly listed as a studio album next to the others, so the "Nine" count stays?
   Proposed default: Yes, leave existing cards and their order untouched.
+
+## Answers
+Q1.1: A neutral, non-factual description of an original mountain-themed illustration (peaks, sky, small gorilla figures), with no claims about tracks, guests or release date. (proposed default accepted)
+Q1.2: Yes. Intro becomes "Nine studio albums, 2001 to 2026". (proposed default accepted)
+Q1.3: No. Show only year and title, matching the other cards, to avoid unverified facts. (proposed default accepted)
+Q1.4: Yes, leave existing cards and their order untouched. (proposed default accepted)
+
+READY

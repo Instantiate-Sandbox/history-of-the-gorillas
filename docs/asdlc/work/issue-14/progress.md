@@ -6,3 +6,4 @@ Code touchpoints: index.html (nav, cards, intro), app.js (compare options), test
 
 ## Needs human
 - None.
+- clarify: round 1 answered (defaults accepted); qa.md marked READY. No REQ file for issue 14.
