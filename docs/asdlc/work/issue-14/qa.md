@@ -22,5 +22,3 @@ Q1.1: A neutral, non-factual description of an original mountain-themed illustra
 Q1.2: Yes. Intro becomes "Nine studio albums, 2001 to 2026". (proposed default accepted)
 Q1.3: No. Show only year and title, matching the other cards, to avoid unverified facts. (proposed default accepted)
 Q1.4: Yes, leave existing cards and their order untouched. (proposed default accepted)
-
-READY
