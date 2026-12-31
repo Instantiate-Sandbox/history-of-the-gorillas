@@ -21,5 +21,3 @@ Q1.1: Nest it under the Plastic Beach entry as a visually indented sub-entry wit
 Q1.2: Yes. Show "2011" with the badge, since the year is factual and keeps chronological order clear. (proposed default accepted)
 Q1.3: "Recorded on the road during the Plastic Beach tour, not a separate album phase." Wording can be edited later. (proposed default accepted)
 Q1.4: Yes, keep the existing illustration, with its title text unchanged. (proposed default accepted)
-
-READY
