@@ -9,3 +9,4 @@ Phase: clarify. Ask how The Fall should be presented (nested under Plastic Beach
 
 Clarify round 1 written to qa.md; awaiting answers.
 - clarify: round 1 answered (all defaults); marked READY
+- plan: plan.md written (3 tasks)
