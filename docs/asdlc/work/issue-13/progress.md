@@ -15,3 +15,4 @@ Clarify round 1 written to qa.md; awaiting answers.
 ## Needs human
 - Glance at the rendered page (no browser here): desktop stagger with 7 top-level items, and 320px layout of the nested Fall entry.
 - verify: `pnpm test` 60/60 green; verify.md written. Visual check still under Needs human.
+- review: feedback.md ("Just push it") acted on: reviewed diff, 60/60 tests green, PR opened. Visual check still under Needs human.
