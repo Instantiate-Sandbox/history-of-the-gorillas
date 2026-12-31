@@ -15,3 +15,11 @@ Q1.3 [nice-to-know] What explanatory text should appear on the entry?
 
 Q1.4 [nice-to-know] Should The Fall keep its own illustration?
   Proposed default: Yes, keep the existing illustration, with its title text unchanged.
+
+## Answers
+Q1.1: Nest it under the Plastic Beach entry as a visually indented sub-entry with a "Tour recording" badge. This shows it belongs to that era without removing it. (proposed default accepted)
+Q1.2: Yes. Show "2011" with the badge, since the year is factual and keeps chronological order clear. (proposed default accepted)
+Q1.3: "Recorded on the road during the Plastic Beach tour, not a separate album phase." Wording can be edited later. (proposed default accepted)
+Q1.4: Yes, keep the existing illustration, with its title text unchanged. (proposed default accepted)
+
+READY
