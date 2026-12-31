@@ -13,3 +13,4 @@ Code touchpoints: index.html (nav, cards, intro), app.js (compare options), test
 - verify: pnpm test 56/0; criteria checked; verify.md written. Next phase: review.
 - review: self-review of diff clean (card, nav, intro, accent, README, tests); 56/0. PR opened. Next: reviewer/release.
 - release: PR #16 merged 2026-12-31. No release PR/tags flow (repo publishes via GitHub Pages workflow). Pages run https://github.com/Instantiate-Sandbox/history-of-the-gorillas/actions/runs/52906325949 succeeded on main (ee94447). Tests 56/0 at verify; coverage min 0 (no coverage cmd).
+- learn: memory written (.asdlc/app/memory/adding-an-album.md); REQ-4 marked built. No CLAUDE.md change.
