@@ -8,3 +8,6 @@ Phase: clarify. Ask: gh-pages branch vs Actions Pages deploy; custom domain; con
 
 ## Clarify (2026-12-31)
 - qa.md round 1 written, all defaults accepted, marked READY. Next phase: spec.
+
+## Spec (2026-12-31)
+- spec.md written (9 ACs). Found issue-4 template omits prefs.js; spec replaces it with a real workflow. Next phase: plan.
